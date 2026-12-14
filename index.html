@@ -182,6 +182,7 @@ footer a:hover{color:var(--ink)}
   <div class="hero-cta rv">
     <a href="#work" class="btn btn-primary">See my work →</a>
     <a href="#contact" class="btn btn-ghost">Start a project</a>
+    <a href="Mirajul-Nahim-CV.pdf" class="btn btn-ghost" download>Download CV ↓</a>
   </div>
   <div class="proof rv">
     <div><b>10+</b><span>store designs built</span></div>
@@ -240,7 +241,7 @@ footer a:hover{color:var(--ink)}
     <div class="eyebrow rv">Tools</div>
     <h2 class="rv" style="margin-bottom:24px">My stack</h2>
     <div class="stack rv">
-      <span>React</span><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Node.js</span><span>Prisma</span><span>PostgreSQL</span><span>Electron</span><span>IndexedDB</span><span>Laravel</span><span>Git & GitHub</span><span>Vercel</span><span>Figma-to-code</span>
+      <span>React</span><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Node.js</span><span>Prisma</span><span>PostgreSQL</span><span>Electron</span><span>IndexedDB</span><span>Laravel</span><span>Python</span><span>Java</span><span>C/C++</span><span>MySQL</span><span>Git & GitHub</span><span>Vercel</span><span>Figma-to-code</span>
     </div>
   </div>
 </section>
@@ -248,14 +249,17 @@ footer a:hover{color:var(--ink)}
 <section id="about" style="background:var(--soft)">
   <div class="wrap about">
     <div>
+      <img src="photo.jpg" alt="Md Mirajul Hossain Nahim" class="rv" style="width:96px;height:96px;border-radius:50%;object-fit:cover;margin-bottom:18px;border:3px solid var(--surface);box-shadow:var(--shadow)">
       <div class="eyebrow rv">About</div>
       <h2 class="rv">A developer who cares about the <span class="serif" style="font-style:italic;color:var(--accent)">details</span></h2>
       <p class="sub rv">I'm a final-year Computer Science & Engineering student at Bangladesh Army University of Engineering & Technology (BAUET). I like turning real business problems into simple software, like an offline accounting app for local shopkeepers and online stores that are easy to manage.</p>
-      <div class="hero-cta rv"><a class="btn btn-ghost" href="https://github.com/mirajulnahim09" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <div class="hero-cta rv"><a class="btn btn-primary" href="Mirajul-Nahim-CV.pdf" download>Download CV ↓</a><a class="btn btn-ghost" href="https://github.com/mirajulnahim09" target="_blank" rel="noopener">GitHub ↗</a></div>
     </div>
     <div class="timeline rv">
       <div class="tl"><small>Dec 2025 — Jan 2026</small><h4>Software Development Intern · LAB AR, Dhaka</h4><p>Worked on web projects with Laravel and XAMPP, and learned team workflows and SOPs.</p></div>
-      <div class="tl"><small>2022 — 2027</small><h4>B.Sc. in CSE · BAUET</h4><p>Algorithms, web technologies, databases and software engineering.</p></div>
+      <div class="tl"><small>Jul 2022 — Expected 2027</small><h4>B.Sc. in CSE · BAUET</h4><p>Bangladesh Army University of Engineering & Technology. Software development, databases, networking and algorithms.</p></div>
+      <div class="tl"><small>2019 — 2022</small><h4>HSC · Science · GPA 4.20</h4><p>Kushtia Islamia College</p></div>
+      <div class="tl"><small>2018 — 2019</small><h4>SSC · Science · GPA 4.22</h4><p>Sirajul Haque Muslim High School, Kushtia</p></div>
       <div class="tl"><small>Now</small><h4>Freelance web developer</h4><p>Building e-commerce sites, landing pages and dashboards for clients.</p></div>
     </div>
   </div>
@@ -291,7 +295,7 @@ footer a:hover{color:var(--ink)}
 <footer>
   <div class="wrap">
     <span>© <span id="yr"></span> Md Mirajul Hossain Nahim · Kushtia, Bangladesh</span>
-    <span><a href="mailto:mirajulhossain013@gmail.com">Email</a> · <a href="https://github.com/mirajulnahim09" target="_blank" rel="noopener">GitHub</a> · <a href="https://x.com/Mirajul_Nahim09" target="_blank" rel="noopener">X</a></span>
+    <span><a href="mailto:mirajulhossain013@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/mirajulnahim" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/mirajulnahim09" target="_blank" rel="noopener">GitHub</a> · <a href="https://x.com/Mirajul_Nahim09" target="_blank" rel="noopener">X</a></span>
   </div>
 </footer>
 
@@ -312,6 +316,8 @@ const PROJECTS = [
   {t:"store",name:"Bazario",cat:"Marketplace",c:["#0f766e","#14b8a6"],d:"Multi-vendor marketplace with seller shops, many categories and admin control.",tags:["Next.js","Tailwind","Multi-vendor"],demo:"https://claude.ai/artifact/Q1m4FuDANYpZp2WA4PNkVv"},
   {t:"app",name:"Hishab Khata",cat:"Desktop app",c:["#0f172a","#22c55e"],d:"Offline-first inventory & accounting app for Bangladeshi shops. Bengali UI, sales parser, supplier & cash management, reports and AES-256 encryption.",tags:["React","TypeScript","Electron","Dexie"]},
   {t:"app",name:"Game Top-up Store",cat:"Web platform",c:["#dc2626","#fb923c"],d:"Diamond top-up store with wallet, manual bKash/Nagad verification and a simple admin panel.",tags:["Next.js","Prisma","PostgreSQL","NextAuth"]},
+  {t:"app",name:"StudyCraft",cat:"Course automation",c:["#0e7490","#67e8f9"],d:"Full-stack course management website with integrated database.",tags:["HTML","CSS","JavaScript"]},
+  {t:"app",name:"Airline Management System",cat:"Java application",c:["#1e3a8a","#60a5fa"],d:"Object-oriented desktop application for flights and bookings.",tags:["Java","OOP"]},
   {t:"app",name:"Kori",cat:"Finance web app",c:["#4338ca","#a78bfa"],d:"Personal money tracker for income, expenses, bKash/Nagad/bank and loans.",tags:["Next.js","Vercel"]}
 ];
 /* ========================================= */
