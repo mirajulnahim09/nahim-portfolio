@@ -102,6 +102,11 @@ h2{font-size:clamp(30px,4.5vw,48px);letter-spacing:-.03em;line-height:1.08;margi
 .plinks a:hover{text-decoration:underline}
 .feature{grid-column:span 2;display:grid;grid-template-columns:1.1fr 1fr}
 .feature .thumb{aspect-ratio:auto;min-height:320px}
+.thumb.shot{padding:0;background:var(--soft)}
+.thumb.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s}
+.proj:hover .thumb.shot img{transform:scale(1.03)}
+.thumb.shot .brand{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 18px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:24px}
+.feature .thumb.shot{min-height:360px}
 .hidden{display:none!important}
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
@@ -185,8 +190,8 @@ footer a:hover{color:var(--ink)}
     <a href="Mirajul-Nahim-CV.pdf" class="btn btn-ghost" download>Download CV ↓</a>
   </div>
   <div class="proof rv">
-    <div><b>10+</b><span>store designs built</span></div>
-    <div><b>13</b><span>screens per store</span></div>
+    <div><b>25+</b><span>stores & SaaS products</span></div>
+    <div><b>15</b><span>SaaS products ready</span></div>
     <div><b>100%</b><span>mobile responsive</span></div>
     <div><b>24h</b><span>reply time</span></div>
   </div>
@@ -195,10 +200,11 @@ footer a:hover{color:var(--ink)}
 <section id="work">
   <div class="wrap">
     <div class="head">
-      <div><div class="eyebrow">Selected work</div><h2>Stores & products I've built</h2><p class="sub">Every store has a customer side and a full admin panel, designed for phone and desktop.</p></div>
+      <div><div class="eyebrow">Selected work</div><h2>25+ stores & products I've built</h2><p class="sub">10 e-commerce stores and 15 ready-to-launch SaaS products, each with a customer side and a full admin panel, designed for phone and desktop.</p></div>
       <div class="filters" id="filters">
         <button class="chip on" data-f="all">All</button>
         <button class="chip" data-f="store">E-commerce</button>
+        <button class="chip" data-f="saas">SaaS products</button>
         <button class="chip" data-f="app">Apps & tools</button>
       </div>
     </div>
@@ -301,19 +307,34 @@ footer a:hover{color:var(--ink)}
 
 <script>
 /* ===== EDIT HERE: links and projects ===== */
-const LINKS = { fiverr: "", upwork: "" }; // add your profile URLs later
+const LINKS = { fiverr: "https://www.fiverr.com/nahim_proo", upwork: "" }; // add your profile URLs later
 
 const PROJECTS = [
-  {t:"store",name:"Threadline",cat:"Fashion store",c:["#1f2937","#6b7280"],d:"Clothing store with size & colour options, lookbook, cart, checkout and admin panel.",tags:["Next.js","Tailwind","Admin"],demo:"https://claude.ai/artifact/Wm3whoN1Qj2qkU2kA7exfE",feature:true},
-  {t:"store",name:"Voltaro",cat:"Phones & electronics",c:["#1d4ed8","#38bdf8"],d:"Electronics shop with specs, comparison-friendly product pages and order tracking.",tags:["Next.js","Tailwind","Admin"],demo:"https://claude.ai/artifact/YTMcCpFkgsPSphGCMNSsRj"},
-  {t:"store",name:"FreshBasket",cat:"Grocery",c:["#15803d","#84cc16"],d:"Grocery store with quick add-to-cart, categories and delivery slot checkout.",tags:["Next.js","Tailwind","Admin"],demo:"https://claude.ai/artifact/J7taXXTE8K9hFc78sFW89C"},
-  {t:"store",name:"Inkwell Books",cat:"Book store",c:["#7c2d12","#d97706"],d:"Book shop with author pages, genres, reviews and wishlist.",tags:["Next.js","Tailwind","Admin"],demo:"https://claude.ai/artifact/7RsLXVQDJtmyQ7T1CRDL6r"},
-  {t:"store",name:"Glowra",cat:"Beauty",c:["#be185d","#f9a8d4"],d:"Beauty & skincare store with shade options, routines and offers.",tags:["Next.js","Tailwind","Admin"],demo:"https://claude.ai/artifact/PR1n9PQNKDXtsph2YqsR8C"},
-  {t:"store",name:"Oakhaven Home",cat:"Furniture",c:["#78350f","#a8a29e"],d:"Furniture store with room categories, large product galleries and delivery info.",tags:["Next.js","Tailwind","Admin"],demo:"https://claude.ai/artifact/WXJiXbdmWYbpfsvHhzihtA"},
-  {t:"store",name:"Aurum & Co",cat:"Jewelry",c:["#111827","#ca8a04"],d:"Premium jewelry store with elegant product pages and gift options.",tags:["Next.js","Tailwind","Admin"],demo:"https://claude.ai/artifact/VHYY4LF1Zm4PzhB5FcUMfV"},
-  {t:"store",name:"PulseFit",cat:"Sports",c:["#b91c1c","#f97316"],d:"Sports & fitness gear store with bold design and quick filters.",tags:["Next.js","Tailwind","Admin"],demo:"https://claude.ai/artifact/BrkDciXD1bV7rTU9wV5yH5"},
-  {t:"store",name:"Wonderbox",cat:"Kids & toys",c:["#7c3aed","#facc15"],d:"Playful toy store with age filters, gift ideas and bright UI.",tags:["Next.js","Tailwind","Admin"],demo:"https://claude.ai/artifact/YacMUjrChEtMEHrSitCG5u"},
-  {t:"store",name:"Bazario",cat:"Marketplace",c:["#0f766e","#14b8a6"],d:"Multi-vendor marketplace with seller shops, many categories and admin control.",tags:["Next.js","Tailwind","Multi-vendor"],demo:"https://claude.ai/artifact/Q1m4FuDANYpZp2WA4PNkVv"},
+  {t:"store",name:"Threadline",cat:"Fashion store",c:["#1f2937","#6b7280"],d:"Clothing store with size & colour options, lookbook, cart, checkout and admin panel.",tags:["Next.js","Tailwind","Admin"],img:"img/threadline.jpg",feature:true},
+  {t:"store",name:"Voltaro",cat:"Phones & electronics",c:["#1d4ed8","#38bdf8"],d:"Electronics shop with specs, comparison-friendly product pages and order tracking.",tags:["Next.js","Tailwind","Admin"],img:"img/voltaro.jpg"},
+  {t:"store",name:"FreshBasket",cat:"Grocery",c:["#15803d","#84cc16"],d:"Grocery store with quick add-to-cart, categories and delivery slot checkout.",tags:["Next.js","Tailwind","Admin"],img:"img/freshbasket.jpg"},
+  {t:"store",name:"Inkwell Books",cat:"Book store",c:["#7c2d12","#d97706"],d:"Book shop with author pages, genres, reviews and wishlist.",tags:["Next.js","Tailwind","Admin"],img:"img/inkwell.jpg"},
+  {t:"store",name:"Glowra",cat:"Beauty",c:["#be185d","#f9a8d4"],d:"Beauty & skincare store with shade options, routines and offers.",tags:["Next.js","Tailwind","Admin"],img:"img/glowra.jpg"},
+  {t:"store",name:"Oakhaven Home",cat:"Furniture",c:["#78350f","#a8a29e"],d:"Furniture store with room categories, large product galleries and delivery info.",tags:["Next.js","Tailwind","Admin"],img:"img/oakhaven.jpg"},
+  {t:"store",name:"Aurum & Co",cat:"Jewelry",c:["#111827","#ca8a04"],d:"Premium jewelry store with elegant product pages and gift options.",tags:["Next.js","Tailwind","Admin"],img:"img/aurum.jpg"},
+  {t:"store",name:"PulseFit",cat:"Sports",c:["#b91c1c","#f97316"],d:"Sports & fitness gear store with bold design and quick filters.",tags:["Next.js","Tailwind","Admin"],img:"img/pulsefit.jpg"},
+  {t:"store",name:"Wonderbox",cat:"Kids & toys",c:["#7c3aed","#facc15"],d:"Playful toy store with age filters, gift ideas and bright UI.",tags:["Next.js","Tailwind","Admin"],img:"img/wonderbox.jpg"},
+  {t:"store",name:"Bazario",cat:"Marketplace",c:["#0f766e","#14b8a6"],d:"Multi-vendor marketplace with seller shops, many categories and admin control.",tags:["Next.js","Tailwind","Multi-vendor"],img:"img/bazario.jpg"},
+  {t:"saas",name:"CiteRadar",cat:"AI SEO & GEO audit SaaS",c:["#0f172a","#334155"],d:"AI search visibility and SEO audit platform for agencies: 28-point audits, ChatGPT/Gemini answer tracking, white-label reports and billing.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/citeradar.jpg"},
+  {t:"saas",name:"Closerly",cat:"AI sales agent SaaS",c:["#0f172a","#334155"],d:"AI agent that answers customers and books appointments on WhatsApp, Messenger and website, with a live shared inbox.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/closerly.jpg"},
+  {t:"saas",name:"LedgerLens",cat:"AI accounting SaaS",c:["#0f172a","#334155"],d:"Reads receipts and invoices in English and Bangla and exports approved expenses to QuickBooks, Xero, Tally and Excel.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/ledgerlens.jpg"},
+  {t:"saas",name:"Recastly",cat:"AI content SaaS",c:["#0f172a","#334155"],d:"Turns one podcast or video into a week of posts, threads, newsletters and quote cards in each brand's own voice.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/recastly.jpg"},
+  {t:"saas",name:"Clientyard",cat:"Client portal SaaS",c:["#0f172a","#334155"],d:"White-label client portal with files, approvals, online invoices and e-signed contracts in one branded link.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/clientyard.jpg"},
+  {t:"saas",name:"Saidso",cat:"Testimonial SaaS",c:["#0f172a","#334155"],d:"Collects video and text testimonials with one link and shows them on any website with an embeddable widget.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/saidso.jpg"},
+  {t:"saas",name:"Recoupr",cat:"Payment recovery SaaS",c:["#0f172a","#334155"],d:"Recovers failed Stripe and Paddle payments with smart retries, dunning emails/SMS and a card-update page.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/recoupr.jpg"},
+  {t:"saas",name:"Bookara",cat:"Booking SaaS",c:["#0f172a","#334155"],d:"Appointment booking for clinics and salons with WhatsApp/SMS reminders, deposits by bKash/Nagad and a staff calendar.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/bookara.jpg"},
+  {t:"saas",name:"Kounter",cat:"Offline-first POS SaaS",c:["#0f172a","#334155"],d:"Point of sale that works without internet: pharmacy batches & expiry, fashion variants, restaurant tables and a due ledger.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/kounter.jpg"},
+  {t:"saas",name:"Doorhop",cat:"Quick-commerce SaaS",c:["#0f172a","#334155"],d:"Grocery delivery platform with mobile storefront, live order board, delivery zones and a rider app with GPS.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/doorhop.jpg"},
+  {t:"saas",name:"Keyvault",cat:"Digital store SaaS",c:["#0f172a","#334155"],d:"Game top-up and digital product store with automatic bKash/Nagad verification and instant code delivery.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/keyvault.jpg"},
+  {t:"saas",name:"Tasklane",cat:"Service marketplace SaaS",c:["#0f172a","#334155"],d:"Multi-vendor home service marketplace with provider panel, technician app and a commission ledger.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/tasklane.jpg"},
+  {t:"saas",name:"Leadsmith",cat:"Lead generation SaaS",c:["#0f172a","#334155"],d:"Finds local businesses, verifies their emails and runs cold email campaigns that stop when someone replies.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/leadsmith.jpg"},
+  {t:"saas",name:"Pactfold",cat:"Proposal & e-sign SaaS",c:["#0f172a","#334155"],d:"Proposals clients can customise and sign on their phone, with deposits and a SHA-256 audit certificate.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/pactfold.jpg"},
+  {t:"saas",name:"Hushstat",cat:"Analytics SaaS",c:["#0f172a","#334155"],d:"Privacy-first website analytics with click heatmaps in one 2 KB script — a Google Analytics alternative.",tags:["PHP 8","MySQL","Multi-tenant"],img:"img/hushstat.jpg"},
   {t:"app",name:"Hishab Khata",cat:"Desktop app",c:["#0f172a","#22c55e"],d:"Offline-first inventory & accounting app for Bangladeshi shops. Bengali UI, sales parser, supplier & cash management, reports and AES-256 encryption.",tags:["React","TypeScript","Electron","Dexie"]},
   {t:"app",name:"Game Top-up Store",cat:"Web platform",c:["#dc2626","#fb923c"],d:"Diamond top-up store with wallet, manual bKash/Nagad verification and a simple admin panel.",tags:["Next.js","Prisma","PostgreSQL","NextAuth"]},
   {t:"app",name:"StudyCraft",cat:"Course automation",c:["#0e7490","#67e8f9"],d:"Full-stack course management website with integrated database.",tags:["HTML","CSS","JavaScript"]},
@@ -325,14 +346,11 @@ const PROJECTS = [
 const grid=document.getElementById('grid');
 grid.innerHTML=PROJECTS.map(p=>`
   <article class="proj rv ${p.feature?'feature':''}" data-t="${p.t}">
-    <div class="thumb" style="background:linear-gradient(135deg,${p.c[0]},${p.c[1]});color:${p.c[0]}">
-      <div class="mock"><i></i><i style="width:70%"></i><div class="row"><b></b><b></b><b></b></div><div class="row"><b></b><b></b><b></b></div></div>
-      <div class="brand"><small>${p.cat}</small>${p.name}</div>
-    </div>
+    ${p.img?`<div class="thumb shot"><img src="${p.img}" alt="${p.name} ${p.cat} screenshot" loading="lazy"><div class="brand"><small>${p.cat}</small>${p.name}</div></div>`:`<div class="thumb" style="background:linear-gradient(135deg,${p.c[0]},${p.c[1]})"><div class="brand"><small>${p.cat}</small>${p.name}</div></div>`}
     <div class="pbody">
       <p>${p.d}</p>
       <div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join('')}</div>
-      <div class="plinks">${p.demo?`<a href="${p.demo}" target="_blank" rel="noopener">View design ↗</a>`:`<span style="color:var(--muted);font-weight:500">Case study on request</span>`}</div>
+      <div class="plinks"><a href="#contact">Ask for a live demo →</a></div>
     </div>
   </article>`).join('');
 
