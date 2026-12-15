@@ -60,8 +60,8 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(54px,8vw,104px);li
 .btn svg{width:18px;height:18px}
 .facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
 .facts .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
-.facts div{padding:22px 16px;border-left:1px solid var(--line)}
-.facts div:first-child{border-left:0;padding-left:0}
+.facts .wrap>div{padding:22px 16px;border-left:1px solid var(--line)}
+.facts .wrap>div:first-child{border-left:0;padding-left:0}
 .facts b{display:block;font-family:var(--display);font-size:36px;font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--gold)}
 .facts span{font-size:14px;color:var(--muted)}
 section{padding:110px 0}
@@ -129,13 +129,28 @@ dialog p{color:var(--text);margin-top:10px;font-weight:600}
 footer{padding:34px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){.col,.badge span::before{animation:none}*{scroll-behavior:auto}}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .step{grid-template-columns:1fr;gap:4px}
+  .proj h3{font-size:36px}
+  .proj{padding:40px 0}
+  .links .btn{flex:1;justify-content:center}
+  .contact .cta .btn{width:100%;justify-content:center}
+  .facts b{font-size:30px}
+  .top .btn{padding:8px 12px!important;font-size:13px!important}
+  .hero{padding-top:96px}
+  .intro{font-size:18px}
+}
+@media (min-width:1600px){.wrap{max-width:1380px}.portrait,.portrait img{width:340px}.portrait img{height:425px}}
 @media (max-width:980px){
   .menu{display:none}
   .hero-in{grid-template-columns:1fr;gap:40px}
-  .wall{width:120%;opacity:.25;right:-30%}
+  .wall{width:130%;opacity:.14;right:-35%}
   .portrait,.portrait img{width:240px}.portrait img{height:300px}
   .facts .wrap{grid-template-columns:repeat(2,1fr)}
-  .facts div{border-left:0;padding-left:0;border-bottom:1px solid var(--line)}
+  .facts .wrap>div{border-left:0;padding-left:0}
+  .facts .wrap>div:nth-child(even){border-left:1px solid var(--line);padding-left:16px}
+  .facts .wrap>div:nth-child(-n+4){border-bottom:1px solid var(--line)}
   .about,.proj{grid-template-columns:1fr;gap:32px}
   .proj:nth-child(even) .viewer{order:0}
   .grid{grid-template-columns:repeat(2,1fr)}
@@ -277,8 +292,8 @@ const FEATURED=[
 document.getElementById('projects').innerHTML=FEATURED.map(p=>{
   const shots=[`img/${p.id}.jpg`,`img/${p.id}-2.jpg`,`img/${p.id}-3.jpg`];
   return `<article class="proj">
-    <div class="viewer"><div class="main"><div class="chrome"><i></i><i></i><i></i></div><img src="${shots[0]}" alt="${p.name} screen 1" loading="lazy"></div>
-      <div class="thumbs">${shots.map((s,i)=>`<button aria-pressed="${i===0}" aria-label="Show ${p.name} screen ${i+1}" data-src="${s}"><img src="${s}" alt="" loading="lazy"></button>`).join('')}</div></div>
+    <div class="viewer"><div class="main"><div class="chrome"><i></i><i></i><i></i></div><img src="${shots[0]}" alt="${p.name} screen 1" ></div>
+      <div class="thumbs">${shots.map((s,i)=>`<button aria-pressed="${i===0}" aria-label="Show ${p.name} screen ${i+1}" data-src="${s}"><img src="${s}" alt="" ></button>`).join('')}</div></div>
     <div><div class="type">${p.type}</div><h3>${p.name}</h3><p>${p.d}</p>
       <ul>${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul>
       <div class="stack">${p.stack.map(x=>`<span>${x}</span>`).join('')}</div>
@@ -291,7 +306,7 @@ document.querySelectorAll('.viewer').forEach(v=>v.addEventListener('click',e=>{
 }));
 const ALL=[["saas","CiteRadar","AI SEO audit"],["saas","Closerly","AI sales agent"],["saas","LedgerLens","Receipt scanner"],["saas","Recastly","Content repurposing"],["saas","Clientyard","Client portal"],["saas","Saidso","Testimonials"],["saas","Recoupr","Payment recovery"],["saas","Bookara","Appointment booking"],["saas","Kounter","Offline POS"],["saas","Doorhop","Grocery delivery"],["saas","Keyvault","Digital store"],["saas","Tasklane","Service marketplace"],["saas","Leadsmith","Lead generation"],["saas","Pactfold","Proposals & e-sign"],["saas","Hushstat","Privacy analytics"],["store","Threadline","Fashion store"],["store","Voltaro","Electronics store"],["store","FreshBasket","Grocery store"],["store","Inkwell","Book store"],["store","Glowra","Beauty store"],["store","Oakhaven","Furniture store"],["store","Aurum","Jewelry store"],["store","PulseFit","Sports store"],["store","Wonderbox","Toy store"],["store","Bazario","Multi-vendor marketplace"]];
 const grid=document.getElementById('grid');
-grid.innerHTML=ALL.map(([t,n,d])=>`<button class="tile" data-t="${t}" data-src="img/${n.toLowerCase()}.jpg" data-name="${n} · ${d}"><img src="img/${n.toLowerCase()}.jpg" alt="${n} screenshot" loading="lazy"><div><b>${n}</b><span>${d}</span></div></button>`).join('');
+grid.innerHTML=ALL.map(([t,n,d])=>`<button class="tile" data-t="${t}" data-src="img/${n.toLowerCase()}.jpg" data-name="${n} · ${d}"><img src="img/${n.toLowerCase()}.jpg" alt="${n} screenshot" ><div><b>${n}</b><span>${d}</span></div></button>`).join('');
 document.querySelector('.filters').addEventListener('click',e=>{
   const b=e.target.closest('.chip'); if(!b) return;
   document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));
