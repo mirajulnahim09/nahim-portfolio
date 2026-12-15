@@ -4,328 +4,308 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Md Mirajul Hossain Nahim — Software Engineer</title>
-<meta name="description" content="Md Mirajul Hossain Nahim, final-year CSE student at BAUET, Bangladesh. Full-stack software engineer building SaaS products, POS systems and e-commerce platforms with PHP, React, Next.js and TypeScript.">
+<meta name="description" content="Md Mirajul Hossain Nahim, final-year CSE student at BAUET, Bangladesh. Full-stack software engineer who has built 25 products: multi-tenant SaaS platforms, offline-first POS and e-commerce stores.">
 <meta property="og:title" content="Md Mirajul Hossain Nahim — Software Engineer">
-<meta property="og:description" content="Final-year CSE student at BAUET. 25+ products built: SaaS platforms, offline-first POS, e-commerce stores.">
+<meta property="og:description" content="Final-year CSE at BAUET. 25 products built: 15 SaaS platforms and 10 e-commerce stores.">
 <meta property="og:image" content="img/kounter.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#F5F7F4; --surface:#FFFFFF; --ink:#10231C; --muted:#56665E; --line:#D8DFDA;
-  --green:#006A4E; --green-soft:#E3EFEA; --red:#E03A3E;
-  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif;
+  --bg:#0A231C; --bg2:#0F2D24; --card:#13362B; --line:#24493D;
+  --text:#F1EEE4; --muted:#A7B8AF; --gold:#F2B53A; --red:#E5484D;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Hanken Grotesk",system-ui,sans-serif;
 }
-[data-theme="dark"]{--paper:#0E1A15;--surface:#13231C;--ink:#E9F0EC;--muted:#9DB0A6;--line:#25392F;--green:#3FBF8F;--green-soft:#173328}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:16px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--text);font:17px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
-.page{max-width:1240px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:400px 1fr;gap:72px}
-
-/* left column */
-.side{position:sticky;top:0;height:100vh;padding:64px 0 40px;display:flex;flex-direction:column}
-.me{display:flex;align-items:center;gap:14px}
-.me img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--line)}
-.status{font-size:13.5px;color:var(--muted);line-height:1.4}
-.status b{display:flex;align-items:center;gap:7px;color:var(--ink);font-weight:600}
-.status b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 20%,transparent)}
-h1{font-family:var(--display);font-weight:800;font-size:56px;line-height:.95;letter-spacing:-.035em;margin:30px 0 14px}
-h1 span{display:block;color:var(--green)}
-.role{font-size:18px;font-weight:500;margin-bottom:10px}
-.pitch{color:var(--muted);max-width:34ch}
-nav.toc{margin:40px 0 auto;display:flex;flex-direction:column;gap:2px}
-nav.toc a{display:flex;align-items:center;gap:14px;padding:6px 0;color:var(--muted);font-size:14px;font-weight:500}
-nav.toc a::before{content:"";width:28px;height:1px;background:currentColor;transition:width .2s}
-nav.toc a:hover,nav.toc a.on{color:var(--ink)}
-nav.toc a.on::before{width:56px;background:var(--green);height:2px}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:600;font-size:14.5px;border:1px solid var(--line);background:var(--surface)}
-.btn.primary{background:var(--green);border-color:var(--green);color:#fff}
-.btn:hover{border-color:var(--ink)}
-.btn.primary:hover{filter:brightness(1.08)}
-.social{display:flex;gap:18px;margin-top:22px;font-size:14px;color:var(--muted)}
-.social a:hover{color:var(--green)}
-.theme{position:fixed;top:18px;right:18px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;z-index:5}
-
-/* main */
-main{padding:64px 0 96px}
-section{padding-bottom:88px;scroll-margin-top:32px}
-h2{font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:-.02em;margin-bottom:22px}
-h3{font-size:18px;font-weight:600;line-height:1.35}
-p+p{margin-top:14px}
-.lead{font-size:18px;max-width:62ch}
-.muted{color:var(--muted)}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:30px}
-.facts div{padding:18px 18px 18px 0}
-.facts div+div{padding-left:18px;border-left:1px solid var(--line)}
-.facts b{display:block;font-family:var(--display);font-size:30px;letter-spacing:-.02em;line-height:1.1}
-.facts span{font-size:13.5px;color:var(--muted)}
-
-/* timeline rows */
-.row{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--line)}
-.row:last-child{border-bottom:1px solid var(--line)}
-.when{font-size:13.5px;color:var(--muted);padding-top:2px}
-.row h3 small{display:block;font-weight:400;color:var(--muted);font-size:15px}
-.row p{color:var(--muted);margin-top:8px;font-size:15px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.tags span{font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--green-soft);color:var(--green);font-weight:500}
-
-/* case studies */
-.case{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;padding:30px 0;border-top:1px solid var(--line);align-items:start}
-.case:nth-of-type(even) .shot{order:2}
-.shot{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--surface);box-shadow:0 18px 40px -24px rgba(16,35,28,.45)}
-.shot .bar{display:flex;gap:5px;padding:9px 11px;border-bottom:1px solid var(--line)}
-.shot .bar i{width:8px;height:8px;border-radius:50%;background:var(--line)}
-.shot img{aspect-ratio:16/10;object-fit:cover;object-position:top}
-.case .kind{font-size:13.5px;color:var(--green);font-weight:600;margin-bottom:4px}
-.case h3{font-family:var(--display);font-size:24px;font-weight:700;letter-spacing:-.015em}
-.case p{color:var(--muted);font-size:15px;margin-top:10px}
-.case ul{margin-top:12px;padding-left:18px;color:var(--muted);font-size:14.5px}
-.case li{margin:3px 0}
-.case li::marker{color:var(--green)}
-
-/* other work */
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
-.chip{font:500 13.5px var(--body);padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.tile{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
-.tile img{aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.top{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+.top.solid{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.mark{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.02em}
+.mark i{font-style:normal;color:var(--gold)}
+.menu{display:flex;gap:26px;font-size:15px;color:var(--muted)}
+.menu a:hover{color:var(--text)}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;padding:110px 0 70px}
+.wall{position:absolute;top:-10%;right:-6%;width:62%;height:130%;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;transform:rotate(-8deg) skewX(-4deg);opacity:.5;pointer-events:none;
+  mask-image:linear-gradient(90deg,transparent 15%,#000 55%,#000 85%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent 15%,#000 55%,#000 85%,transparent)}
+.col{display:flex;flex-direction:column;gap:16px;animation:drift 60s linear infinite}
+.col:nth-child(2){animation-direction:reverse;animation-duration:75s}
+.col:nth-child(3){animation-duration:68s}
+.col img{border-radius:10px;border:1px solid var(--line);aspect-ratio:16/10;object-fit:cover;object-position:top}
+@keyframes drift{to{transform:translateY(-50%)}}
+.hero-in{position:relative;display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+.portrait{position:relative;width:300px}
+.portrait img{width:300px;height:375px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.portrait::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--gold);border-radius:22px;z-index:-1}
+.badge{position:absolute;left:-18px;bottom:28px;background:var(--text);color:var(--bg);padding:10px 14px;border-radius:12px;font-size:14px;font-weight:600;line-height:1.3;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.badge span{display:flex;align-items:center;gap:7px}
+.badge span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);animation:pulse 2s infinite}
+.badge small{display:block;font-weight:500;opacity:.7;font-size:12.5px}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(229,72,77,.15)}}
+.hello{color:var(--gold);font-weight:600;font-size:17px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(54px,8vw,104px);line-height:.92;letter-spacing:-.045em;margin:10px 0 22px}
+.intro{font-size:20px;color:var(--muted);max-width:30ch}
+.intro b{color:var(--text);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:12px;font-weight:600;font-size:15.5px;border:1px solid var(--line);background:var(--bg2);transition:border-color .2s,transform .2s}
+.btn:hover{border-color:var(--gold);transform:translateY(-2px)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#1B1405}
+.btn svg{width:18px;height:18px}
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.facts .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.facts div{padding:22px 16px;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font-family:var(--display);font-size:36px;font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--gold)}
+.facts span{font-size:14px;color:var(--muted)}
+section{padding:110px 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(36px,5vw,58px);letter-spacing:-.035em;line-height:1;margin-bottom:18px}
+.kicker{color:var(--muted);max-width:56ch;font-size:18px;margin-bottom:46px}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:64px}
+.about p{color:var(--muted);font-size:18px}
+.about p+p{margin-top:16px}
+.about p b{color:var(--text);font-weight:600}
+.path{display:flex;flex-direction:column}
+.step{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step .yr{color:var(--gold);font-weight:600;font-size:14.5px}
+.step h3{font-size:17.5px;line-height:1.35}
+.step p{font-size:15px;color:var(--muted);margin-top:4px}
+.proj{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.proj:nth-child(even) .viewer{order:2}
+.viewer .main{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.viewer .chrome{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.viewer .chrome i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.viewer .main img{aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%}
+.thumbs{display:flex;gap:10px;margin-top:12px}
+.thumbs button{flex:1;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:none;cursor:pointer;opacity:.55;transition:opacity .2s,border-color .2s}
+.thumbs button[aria-pressed="true"]{opacity:1;border-color:var(--gold)}
+.thumbs img{aspect-ratio:16/10;object-fit:cover;object-position:top}
+.proj .type{color:var(--gold);font-weight:600;font-size:15px}
+.proj h3{font-family:var(--display);font-weight:800;font-size:44px;letter-spacing:-.035em;line-height:1;margin:6px 0 14px}
+.proj p{color:var(--muted)}
+.proj ul{list-style:none;margin:16px 0}
+.proj li{padding:7px 0 7px 26px;position:relative;font-size:15.5px;border-top:1px dashed var(--line)}
+.proj li::before{content:"";position:absolute;left:2px;top:19px;width:12px;height:2px;background:var(--gold)}
+.stack{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 20px}
+.stack span{font-size:13px;padding:4px 11px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links .btn{padding:10px 16px;font-size:14.5px}
+.filters{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.chip{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:none;cursor:pointer;font-size:14.5px;color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:var(--card);padding:0;text-align:left}
+.tile img{aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .4s;width:100%}
+.tile:hover img{transform:scale(1.05)}
 .tile div{padding:10px 12px}
-.tile b{font-size:14.5px}
-.tile span{display:block;font-size:12.5px;color:var(--muted)}
+.tile b{font-size:15px;display:block}
+.tile span{font-size:13px;color:var(--muted)}
 .tile[hidden]{display:none}
-
-/* skills */
-.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:0 32px}
-.skills div{padding:16px 0;border-top:1px solid var(--line)}
-.skills h3{font-size:14px;color:var(--muted);font-weight:500;margin-bottom:6px}
-.skills p{font-size:15.5px}
-
-.contact{background:var(--ink);color:var(--paper);border-radius:18px;padding:40px}
-.contact h2{color:var(--paper)}
-.contact p{opacity:.75;max-width:52ch}
-.contact .actions .btn{background:transparent;color:var(--paper);border-color:color-mix(in srgb,var(--paper) 30%,transparent)}
-.contact .actions .btn.primary{background:var(--green);border-color:var(--green);color:#fff}
-[data-theme="dark"] .contact{background:var(--surface);color:var(--ink)}
-[data-theme="dark"] .contact h2{color:var(--ink)}
-[data-theme="dark"] .contact .actions .btn{color:var(--ink)}
-footer{font-size:13.5px;color:var(--muted);margin-top:40px}
-
-/* single load moment */
-@media (prefers-reduced-motion:no-preference){
-  .side>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
-  .side>*:nth-child(2){animation-delay:.08s}.side>*:nth-child(3){animation-delay:.16s}.side>*:nth-child(4){animation-delay:.24s}.side>*:nth-child(n+5){animation-delay:.32s}
-  @keyframes rise{from{opacity:0;transform:translateY(14px)}}
-}
-
-@media (max-width:1000px){
-  .page{grid-template-columns:1fr;gap:0;padding:0 22px}
-  .side{position:static;height:auto;padding:56px 0 8px}
-  nav.toc{display:none}
-  h1{font-size:46px}
-  main{padding-top:40px}
-  .case,.case:nth-of-type(even){grid-template-columns:1fr}
-  .case:nth-of-type(even) .shot{order:0}
-}
-@media (max-width:640px){
-  .gallery{grid-template-columns:1fr 1fr}
-  .skills{grid-template-columns:1fr}
-  .row{grid-template-columns:1fr;gap:4px}
-  .facts{grid-template-columns:1fr}
-  .facts div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
-  .contact{padding:28px}
+dialog{border:0;background:transparent;max-width:min(1100px,92vw);margin:auto}
+dialog::backdrop{background:rgba(5,15,12,.85)}
+dialog img{border-radius:12px;width:100%}
+dialog p{color:var(--text);margin-top:10px;font-weight:600}
+.repos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.repo{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--bg2);display:flex;flex-direction:column;gap:8px;transition:border-color .2s}
+.repo:hover{border-color:var(--gold)}
+.repo h3{font-size:17px}
+.repo p{font-size:14.5px;color:var(--muted);flex:1}
+.repo small{font-size:13px;color:var(--gold)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill{padding:24px;border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
+.skill h3{font-size:15px;color:var(--gold);margin-bottom:10px;font-weight:600}
+.skill p{font-size:16px;line-height:1.8}
+.contact{text-align:center}
+.contact h2{font-size:clamp(44px,7vw,92px)}
+.contact .kicker{margin:0 auto 34px}
+.contact .cta{justify-content:center}
+footer{padding:34px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.col,.badge span::before{animation:none}*{scroll-behavior:auto}}
+@media (max-width:980px){
+  .menu{display:none}
+  .hero-in{grid-template-columns:1fr;gap:40px}
+  .wall{width:120%;opacity:.25;right:-30%}
+  .portrait,.portrait img{width:240px}.portrait img{height:300px}
+  .facts .wrap{grid-template-columns:repeat(2,1fr)}
+  .facts div{border-left:0;padding-left:0;border-bottom:1px solid var(--line)}
+  .about,.proj{grid-template-columns:1fr;gap:32px}
+  .proj:nth-child(even) .viewer{order:0}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .repos,.skills{grid-template-columns:1fr}
+  section{padding:80px 0}
 }
 </style>
 </head>
 <body>
-<button class="theme" id="theme" aria-label="Switch light or dark theme">◐</button>
-<div class="page">
-
-<aside class="side">
-  <div class="me">
-    <img src="photo.jpg" alt="Md Mirajul Hossain Nahim">
-    <div class="status"><b>Open to graduate roles</b>Bangladesh, on-site or remote</div>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="mark" href="#">nahim<i>.</i></a>
+    <nav class="menu" aria-label="Sections"><a href="#about">About</a><a href="#work">Projects</a><a href="#all">All work</a><a href="#code">Code</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+    <a class="btn gold" href="Mirajul-Nahim-CV.pdf" download style="padding:9px 16px;font-size:14px">Download CV</a>
   </div>
-  <h1>Mirajul<span>Nahim</span></h1>
-  <p class="role">Software engineer · Final-year CSE, BAUET</p>
-  <p class="pitch">I build complete web products end to end, from database and business logic to the screen a shopkeeper or customer uses every day.</p>
-  <nav class="toc" aria-label="Sections">
-    <a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
-  </nav>
-  <div>
-    <div class="actions">
-      <a class="btn primary" href="Mirajul-Nahim-CV.pdf" download>Download CV</a>
-      <a class="btn" href="mailto:mirajulhossain013@gmail.com">Email me</a>
+</header>
+
+<section class="hero" aria-label="Introduction">
+  <div class="wall" aria-hidden="true" id="wall"></div>
+  <div class="wrap hero-in">
+    <div class="portrait">
+      <img src="photo-portrait.jpg" alt="Md Mirajul Hossain Nahim">
+      <div class="badge"><span>Open to graduate roles</span><small>Bangladesh · on-site or remote</small></div>
     </div>
-    <div class="social">
-      <a href="https://www.linkedin.com/in/mirajulnahim" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/mirajulnahim09" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://x.com/Mirajul_Nahim09" target="_blank" rel="noopener">X</a>
-      <a href="https://www.fiverr.com/nahim_proo" target="_blank" rel="noopener">Fiverr</a>
-    </div>
-  </div>
-</aside>
-
-<main>
-  <section id="about">
-    <h2>About</h2>
-    <p class="lead">I'm Md Mirajul Hossain Nahim, a Computer Science and Engineering student at Bangladesh Army University of Engineering &amp; Technology, graduating in 2027.</p>
-    <p class="muted">I like software that solves an everyday problem for a real person. One of my first real projects was an offline inventory and accounting app for a local shop. Since then I have built point-of-sale systems that keep working during load-shedding, stores that verify bKash payments automatically, and multi-tenant SaaS platforms with billing, roles and admin panels.</p>
-    <p class="muted">I'm looking for a graduate or junior software engineer role where I can learn from a strong team and ship production code from the first month.</p>
-    <div class="facts">
-      <div><b>25+</b><span>products built and documented</span></div>
-      <div><b>15</b><span>multi-tenant SaaS platforms</span></div>
-      <div><b>1</b><span>internship, Lab AR, Dhaka</span></div>
-    </div>
-  </section>
-
-  <section id="experience">
-    <h2>Experience</h2>
-    <div class="row">
-      <div class="when">Dec 2025 – Jan 2026</div>
-      <div><h3>Software Development Intern<small>Lab AR, Dhaka</small></h3>
-        <p>Worked on web projects with Laravel, PHP and MySQL and learned the team's workflow and SOPs.</p>
-        <div class="tags"><span>Laravel</span><span>PHP</span><span>MySQL</span><span>Git</span></div></div>
-    </div>
-    <div class="row">
-      <div class="when">2025 – Present</div>
-      <div><h3>Independent developer<small>Self-employed</small></h3>
-        <p>Built and maintain Hishab Khata, an inventory and accounting desktop app used by a local shop. Designed and documented 15 SaaS products and 10 e-commerce store templates.</p>
-        <div class="tags"><span>React</span><span>TypeScript</span><span>Electron</span><span>PHP 8</span></div></div>
-    </div>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-    <div class="row">
-      <div class="when">2022 – 2027 (expected)</div>
-      <div><h3>B.Sc. in Computer Science and Engineering<small>Bangladesh Army University of Engineering &amp; Technology (BAUET)</small></h3>
-        <p>Thesis: Satellite image change detection for sea level rise assessment and coastal risk prediction in Bangladesh, with Cox's Bazar as the study area.</p>
-        <p>Coursework includes data structures and algorithms, database systems, software engineering, computer networks, artificial intelligence and computer graphics.</p></div>
-    </div>
-    <div class="row">
-      <div class="when">2019 – 2022</div>
-      <div><h3>Higher Secondary Certificate, Science<small>Kushtia Islamia College · GPA 4.20 / 5.00</small></h3></div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Selected projects</h2>
-
-    <article class="case">
-      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/kounter.jpg" alt="Kounter point-of-sale dashboard" loading="lazy"></div>
-      <div><div class="kind">Offline-first POS · SaaS</div><h3>Kounter</h3>
-        <p>A point-of-sale system for pharmacies, fashion shops and restaurants that keeps selling with no internet and syncs each sale exactly once when the connection returns.</p>
-        <ul><li>Sales queued in the browser with unique IDs, so nothing is lost or duplicated</li><li>Medicine batches and expiry, size and colour variants, restaurant tables and kitchen screen</li><li>Customer due (baki) ledger and profit calculated from real batch cost</li></ul>
-        <div class="tags"><span>PHP 8</span><span>MySQL / SQLite</span><span>Service worker</span><span>Multi-tenant</span></div></div>
-    </article>
-
-    <article class="case">
-      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/keyvault.jpg" alt="Keyvault store dashboard" loading="lazy"></div>
-      <div><div class="kind">E-commerce · Payments</div><h3>Keyvault</h3>
-        <p>A store for game top-ups and digital codes that confirms bKash and Nagad payments automatically from the shop's payment SMS, so staff no longer check screenshots by hand.</p>
-        <ul><li>Transaction IDs matched to orders, with short and duplicate payments flagged</li><li>Encrypted code stock delivered instantly on the order page and by email</li><li>Fraud rules, risk review and a top-up queue by player ID</li></ul>
-        <div class="tags"><span>PHP 8</span><span>MySQL</span><span>Payments</span><span>Security</span></div></div>
-    </article>
-
-    <article class="case">
-      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/doorhop.jpg" alt="Doorhop live order dashboard" loading="lazy"></div>
-      <div><div class="kind">Logistics · Real-time</div><h3>Doorhop</h3>
-        <p>A quick-commerce platform for grocery delivery: a mobile storefront for customers, a live order board for pickers and a rider app with GPS.</p>
-        <ul><li>Delivery zones drawn on a map, time slots and store hours</li><li>Riders tracked live, with a 4-digit code to confirm each delivery</li><li>Cash on delivery reconciled per rider</li></ul>
-        <div class="tags"><span>PHP 8</span><span>Leaflet / OSM</span><span>PWA</span></div></div>
-    </article>
-
-    <article class="case">
-      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/citeradar.jpg" alt="CiteRadar agency dashboard" loading="lazy"></div>
-      <div><div class="kind">AI · SEO</div><h3>CiteRadar</h3>
-        <p>An audit platform that checks whether ChatGPT, Claude, Perplexity and Gemini recommend a business, and shows what to fix when they don't.</p>
-        <ul><li>28-point SEO and AI-readiness audit with a background multi-page crawler</li><li>Prompt tracking across four AI models with competitor share of voice</li><li>White-label PDF reports and built-in subscription billing</li></ul>
-        <div class="tags"><span>PHP 8</span><span>LLM APIs</span><span>Crawling</span></div></div>
-    </article>
-
-    <article class="case">
-      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/ledgerlens.jpg" alt="LedgerLens receipt review screen" loading="lazy"></div>
-      <div><div class="kind">AI · Accounting</div><h3>LedgerLens</h3>
-        <p>Reads receipts and invoices in English and Bangla and sends approved expenses to QuickBooks, Xero, Tally or Excel.</p>
-        <ul><li>AI vision extraction, with in-browser OCR as a fallback that never invents numbers</li><li>Side-by-side review for accountants and duplicate detection</li></ul>
-        <div class="tags"><span>PHP 8</span><span>OCR</span><span>Vision models</span></div></div>
-    </article>
-
-    <article class="case">
-      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/bazario.jpg" alt="Bazario marketplace home page" loading="lazy"></div>
-      <div><div class="kind">E-commerce · Frontend</div><h3>Bazario</h3>
-        <p>A multi-vendor marketplace with seller shops, flash deals and an admin panel. One of ten complete store designs, each with 13 customer and admin screens.</p>
-        <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span></div></div>
-    </article>
-  </section>
-
-  <section id="more">
-    <h2>More work</h2>
-    <div class="filters" role="group" aria-label="Filter projects">
-      <button class="chip" data-f="all" aria-pressed="true">All</button>
-      <button class="chip" data-f="saas" aria-pressed="false">SaaS</button>
-      <button class="chip" data-f="store" aria-pressed="false">Stores</button>
-    </div>
-    <div class="gallery" id="gallery"></div>
-    <div class="row" style="margin-top:28px">
-      <div class="when">Desktop &amp; academic</div>
-      <div><h3>Hishab Khata, StudyCraft, Airline Management System, Kori</h3>
-        <p>An offline Electron accounting app built for a local shop, a course management website, a Java OOP booking system and a personal finance tracker. Code on <a href="https://github.com/mirajulnahim09" style="color:var(--green);font-weight:600" target="_blank" rel="noopener">GitHub</a>.</p></div>
-    </div>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div><h3>Languages</h3><p>TypeScript, JavaScript, PHP, Python, Java, C/C++, SQL</p></div>
-      <div><h3>Frontend</h3><p>React, Next.js, Tailwind CSS, HTML, CSS, responsive design</p></div>
-      <div><h3>Backend &amp; data</h3><p>Laravel, Node.js, MySQL, PostgreSQL, SQLite, Prisma, REST APIs</p></div>
-      <div><h3>Tools</h3><p>Git, GitHub, Vercel, cPanel, Electron, XAMPP, Figma</p></div>
-      <div><h3>CS fundamentals</h3><p>Data structures, algorithms, OOP, DBMS, networking</p></div>
-      <div><h3>Languages spoken</h3><p>Bangla (native), English (fluent)</p></div>
-    </div>
-  </section>
-
-  <section id="contact" style="padding-bottom:0">
-    <div class="contact">
-      <h2>Let's talk</h2>
-      <p>I'm available for graduate and junior software engineer roles in Bangladesh or remote. I reply to every message within a day.</p>
-      <div class="actions">
-        <a class="btn primary" href="mailto:mirajulhossain013@gmail.com?subject=Opportunity">mirajulhossain013@gmail.com</a>
-        <a class="btn" href="tel:+8801868194262">+880 1868-194262</a>
-        <a class="btn" href="https://www.linkedin.com/in/mirajulnahim" target="_blank" rel="noopener">LinkedIn</a>
+    <div>
+      <div class="hello">Hi, I'm Md Mirajul Hossain Nahim</div>
+      <h1>I build software people use every day.</h1>
+      <p class="intro">Final-year <b>CSE student at BAUET</b> and full-stack developer. I have built <b>25 products</b>, from offline-first POS systems to multi-tenant SaaS platforms.</p>
+      <div class="cta">
+        <a class="btn gold" href="#work">See my projects</a>
+        <a class="btn" href="https://github.com/mirajulnahim09" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.8 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/mirajulnahim" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
       </div>
     </div>
-    <footer>© <span id="yr"></span> Md Mirajul Hossain Nahim, Kushtia, Bangladesh.</footer>
-  </section>
-</main>
-</div>
+  </div>
+</section>
+
+<div class="facts"><div class="wrap">
+  <div><b>25</b><span>products built</span></div>
+  <div><b>15</b><span>multi-tenant SaaS</span></div>
+  <div><b>10</b><span>e-commerce stores</span></div>
+  <div><b>1</b><span>internship, Lab AR</span></div>
+  <div><b>2027</b><span>B.Sc. CSE, BAUET</span></div>
+</div></div>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About me</h2>
+      <p>I'm a Computer Science and Engineering student at <b>Bangladesh Army University of Engineering &amp; Technology</b>, graduating in 2027.</p>
+      <p>I like software that fixes an everyday problem for a real person. One of my first real projects was an offline inventory and accounting app for a local shop. Since then I have built <b>point-of-sale systems that keep selling during load-shedding</b>, stores that <b>verify bKash payments automatically</b>, and <b>multi-tenant SaaS platforms</b> with billing, roles and admin panels.</p>
+      <p>My thesis uses satellite images to detect shoreline change and predict coastal risk in Cox's Bazar.</p>
+      <p>I'm looking for a graduate or junior software engineer role where I can learn from a strong team and ship production code early.</p>
+    </div>
+    <div class="path" aria-label="Experience and education">
+      <div class="step"><div class="yr">Now</div><div><h3>Independent developer</h3><p>15 SaaS products, 10 store templates, Hishab Khata desktop app</p></div></div>
+      <div class="step"><div class="yr">Dec 2025 – Jan 2026</div><div><h3>Software Development Intern, Lab AR</h3><p>Dhaka. Web projects with Laravel, PHP and MySQL; team workflow and SOPs</p></div></div>
+      <div class="step"><div class="yr">2022 – 2027</div><div><h3>B.Sc. in CSE, BAUET</h3><p>Thesis: satellite image change detection for sea level rise and coastal risk in Bangladesh</p></div></div>
+      <div class="step"><div class="yr">2019 – 2022</div><div><h3>HSC, Science</h3><p>Kushtia Islamia College, GPA 4.20</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:0">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <p class="kicker">Six products that show how I think: offline sync, payments, real-time logistics, AI and accounting. Click the small screens to switch.</p>
+    <div id="projects"></div>
+  </div>
+</section>
+
+<section id="all" style="padding-top:20px">
+  <div class="wrap">
+    <h2>All 25 products</h2>
+    <p class="kicker">Each has a customer side, an admin panel, documentation and a mobile layout. Click any screen to enlarge it.</p>
+    <div class="filters" role="group" aria-label="Filter products">
+      <button class="chip" data-f="all" aria-pressed="true">All 25</button>
+      <button class="chip" data-f="saas" aria-pressed="false">SaaS platforms</button>
+      <button class="chip" data-f="store" aria-pressed="false">E-commerce stores</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="code" style="padding-top:20px">
+  <div class="wrap">
+    <h2>Code on GitHub</h2>
+    <p class="kicker">Public repositories from university and personal work. The SaaS products are commercial, so their code is private and can be shown in an interview.</p>
+    <div class="repos">
+      <a class="repo" href="https://github.com/mirajulnahim09/StudyCraft-WebProject" target="_blank" rel="noopener"><h3>StudyCraft-WebProject</h3><p>Course automation system: registration, exams, grading and reports with role-based dashboards.</p><small>PHP · MySQL · JavaScript</small></a>
+      <a class="repo" href="https://github.com/mirajulnahim09/AirlineManagementSystem" target="_blank" rel="noopener"><h3>AirlineManagementSystem</h3><p>Java desktop app for flights, bookings and passenger records, built with OOP principles.</p><small>Java · OOP</small></a>
+      <a class="repo" href="https://github.com/mirajulnahim09/nahim-portfolio" target="_blank" rel="noopener"><h3>nahim-portfolio</h3><p>The source of this website: hand-written HTML, CSS and JavaScript, deployed on Vercel.</p><small>HTML · CSS · JavaScript</small></a>
+    </div>
+  </div>
+</section>
+
+<section id="skills" style="padding-top:20px">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="kicker">Grouped the way I use them.</p>
+    <div class="skills">
+      <div class="skill"><h3>Languages</h3><p>TypeScript, JavaScript, PHP, Python, Java, C/C++, SQL</p></div>
+      <div class="skill"><h3>Frontend</h3><p>React, Next.js, Tailwind CSS, HTML, CSS, PWA, responsive design</p></div>
+      <div class="skill"><h3>Backend &amp; data</h3><p>Laravel, Node.js, REST APIs, MySQL, PostgreSQL, SQLite, Prisma</p></div>
+      <div class="skill"><h3>Product features</h3><p>Multi-tenancy, subscription billing, bKash/Nagad &amp; Stripe, offline sync, role-based access</p></div>
+      <div class="skill"><h3>Tools</h3><p>Git, GitHub, Vercel, cPanel, Electron, XAMPP, Figma</p></div>
+      <div class="skill"><h3>CS fundamentals</h3><p>Data structures, algorithms, OOP, DBMS, computer networks</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let's build something.</h2>
+    <p class="kicker">I'm available for graduate and junior software engineer roles in Bangladesh or remote. I reply within a day.</p>
+    <div class="cta">
+      <a class="btn gold" href="mailto:mirajulhossain013@gmail.com?subject=Opportunity">mirajulhossain013@gmail.com</a>
+      <a class="btn" href="tel:+8801868194262">+880 1868-194262</a>
+      <a class="btn" href="Mirajul-Nahim-CV.pdf" download>CV (Bangladesh)</a>
+      <a class="btn" href="Mirajul-Nahim-CV-International.pdf" download>CV (International)</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> Md Mirajul Hossain Nahim · Kushtia, Bangladesh</span><span><a href="https://github.com/mirajulnahim09" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/mirajulnahim" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://x.com/Mirajul_Nahim09" target="_blank" rel="noopener">X</a> · <a href="https://www.fiverr.com/nahim_proo" target="_blank" rel="noopener">Fiverr</a></span></div></footer>
+
+<dialog id="zoom"><img alt=""><p></p></dialog>
 
 <script>
-const WORK=[
- ["saas","CiteRadar","AI SEO audit"],["saas","Closerly","AI sales agent"],["saas","LedgerLens","Receipt scanner"],["saas","Recastly","Content repurposing"],["saas","Clientyard","Client portal"],["saas","Saidso","Testimonials"],["saas","Recoupr","Payment recovery"],["saas","Bookara","Appointment booking"],["saas","Kounter","Offline POS"],["saas","Doorhop","Grocery delivery"],["saas","Keyvault","Digital store"],["saas","Tasklane","Service marketplace"],["saas","Leadsmith","Lead generation"],["saas","Pactfold","Proposals & e-sign"],["saas","Hushstat","Privacy analytics"],
- ["store","Threadline","Fashion"],["store","Voltaro","Electronics"],["store","FreshBasket","Grocery"],["store","Inkwell","Books"],["store","Glowra","Beauty"],["store","Oakhaven","Furniture"],["store","Aurum","Jewelry"],["store","PulseFit","Sports"],["store","Wonderbox","Toys"],["store","Bazario","Marketplace"]
+const GH="https://github.com/mirajulnahim09";
+const FEATURED=[
+ {id:"kounter",type:"Offline-first point of sale",name:"Kounter",d:"A POS for pharmacies, fashion shops and restaurants that keeps selling with no internet, then syncs every sale exactly once when the connection returns.",pts:["Sales queued in the browser with unique IDs, so nothing is lost or counted twice","Medicine batches and expiry, size × colour variants, restaurant tables and kitchen screen","Customer due (baki) ledger, and profit from the real batch cost of each sale"],stack:["PHP 8","MySQL / SQLite","Service worker","Multi-tenant"]},
+ {id:"keyvault",type:"Payments & e-commerce",name:"Keyvault",d:"A store for game top-ups and digital codes that confirms bKash and Nagad payments automatically from the shop's payment SMS.",pts:["Transaction IDs matched to orders; short and duplicate payments flagged","Encrypted code stock, delivered instantly on the order page and by email","Fraud rules, risk review and a top-up queue by player ID"],stack:["PHP 8","MySQL","Payments","Security"]},
+ {id:"doorhop",type:"Real-time logistics",name:"Doorhop",d:"A quick-commerce platform: mobile storefront for customers, a live order board for pickers and a rider app with GPS.",pts:["Delivery zones drawn on a map, time slots and store hours","Live rider map and a 4-digit code to confirm each delivery","Cash on delivery reconciled per rider"],stack:["PHP 8","Leaflet / OpenStreetMap","PWA"]},
+ {id:"citeradar",type:"AI & SEO",name:"CiteRadar",d:"Checks whether ChatGPT, Claude, Perplexity and Gemini recommend a business, and shows what to fix when they don't.",pts:["28-point SEO and AI-readiness audit with a background crawler","Prompt tracking across four AI models with competitor share of voice","White-label PDF reports and subscription billing"],stack:["PHP 8","LLM APIs","Crawler"]},
+ {id:"ledgerlens",type:"AI & accounting",name:"LedgerLens",d:"Reads receipts and invoices in English and Bangla and sends approved expenses to QuickBooks, Xero, Tally or Excel.",pts:["AI vision extraction with in-browser OCR fallback that never invents numbers","Side-by-side review for accountants and duplicate detection"],stack:["PHP 8","OCR","Vision models"]},
+ {id:"closerly",type:"AI agent",name:"Closerly",d:"An AI agent that answers customers from the business's own knowledge and books appointments on WhatsApp, Messenger and the website.",pts:["Knowledge base from PDF, DOCX and website pages with hybrid search","Replies in Bangla, English, Arabic or Hindi; hands over to a human when unsure","Live shared inbox where the team can take over at any time"],stack:["PHP 8","RAG","WhatsApp Cloud API"]}
 ];
-const g=document.getElementById('gallery');
-g.innerHTML=WORK.map(([t,n,d])=>`<figure class="tile" data-t="${t}"><img src="img/${n.toLowerCase()}.jpg" alt="${n} screenshot" loading="lazy"><div><b>${n}</b><span>${t==='saas'?'SaaS':'Store'} · ${d}</span></div></figure>`).join('');
+document.getElementById('projects').innerHTML=FEATURED.map(p=>{
+  const shots=[`img/${p.id}.jpg`,`img/${p.id}-2.jpg`,`img/${p.id}-3.jpg`];
+  return `<article class="proj">
+    <div class="viewer"><div class="main"><div class="chrome"><i></i><i></i><i></i></div><img src="${shots[0]}" alt="${p.name} screen 1" loading="lazy"></div>
+      <div class="thumbs">${shots.map((s,i)=>`<button aria-pressed="${i===0}" aria-label="Show ${p.name} screen ${i+1}" data-src="${s}"><img src="${s}" alt="" loading="lazy"></button>`).join('')}</div></div>
+    <div><div class="type">${p.type}</div><h3>${p.name}</h3><p>${p.d}</p>
+      <ul>${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul>
+      <div class="stack">${p.stack.map(x=>`<span>${x}</span>`).join('')}</div>
+      <div class="links"><a class="btn" href="${GH}" target="_blank" rel="noopener">GitHub profile</a><a class="btn" href="mailto:mirajulhossain013@gmail.com?subject=Demo%20of%20${p.name}">Ask for a live demo</a></div>
+    </div></article>`}).join('');
+document.querySelectorAll('.viewer').forEach(v=>v.addEventListener('click',e=>{
+  const b=e.target.closest('.thumbs button'); if(!b) return;
+  v.querySelector('.main img').src=b.dataset.src;
+  v.querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+}));
+const ALL=[["saas","CiteRadar","AI SEO audit"],["saas","Closerly","AI sales agent"],["saas","LedgerLens","Receipt scanner"],["saas","Recastly","Content repurposing"],["saas","Clientyard","Client portal"],["saas","Saidso","Testimonials"],["saas","Recoupr","Payment recovery"],["saas","Bookara","Appointment booking"],["saas","Kounter","Offline POS"],["saas","Doorhop","Grocery delivery"],["saas","Keyvault","Digital store"],["saas","Tasklane","Service marketplace"],["saas","Leadsmith","Lead generation"],["saas","Pactfold","Proposals & e-sign"],["saas","Hushstat","Privacy analytics"],["store","Threadline","Fashion store"],["store","Voltaro","Electronics store"],["store","FreshBasket","Grocery store"],["store","Inkwell","Book store"],["store","Glowra","Beauty store"],["store","Oakhaven","Furniture store"],["store","Aurum","Jewelry store"],["store","PulseFit","Sports store"],["store","Wonderbox","Toy store"],["store","Bazario","Multi-vendor marketplace"]];
+const grid=document.getElementById('grid');
+grid.innerHTML=ALL.map(([t,n,d])=>`<button class="tile" data-t="${t}" data-src="img/${n.toLowerCase()}.jpg" data-name="${n} · ${d}"><img src="img/${n.toLowerCase()}.jpg" alt="${n} screenshot" loading="lazy"><div><b>${n}</b><span>${d}</span></div></button>`).join('');
 document.querySelector('.filters').addEventListener('click',e=>{
   const b=e.target.closest('.chip'); if(!b) return;
   document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));
-  g.querySelectorAll('.tile').forEach(x=>x.hidden=b.dataset.f!=='all'&&x.dataset.t!==b.dataset.f);
+  grid.querySelectorAll('.tile').forEach(x=>x.hidden=b.dataset.f!=='all'&&x.dataset.t!==b.dataset.f);
 });
+const dlg=document.getElementById('zoom');
+grid.addEventListener('click',e=>{const t=e.target.closest('.tile');if(!t)return;dlg.querySelector('img').src=t.dataset.src;dlg.querySelector('img').alt=t.dataset.name;dlg.querySelector('p').textContent=t.dataset.name;dlg.showModal();});
+dlg.addEventListener('click',()=>dlg.close());
+const pics=ALL.map(a=>`img/${a[1].toLowerCase()}.jpg`);
+const cols=[0,1,2].map(c=>pics.filter((_,i)=>i%3===c));
+document.getElementById('wall').innerHTML=cols.map(c=>`<div class="col">${[...c,...c].map(s=>`<img src="${s}" alt="">`).join('')}</div>`).join('');
+const bar=document.getElementById('top');
+addEventListener('scroll',()=>bar.classList.toggle('solid',scrollY>40),{passive:true});
 document.getElementById('yr').textContent=new Date().getFullYear();
-const root=document.documentElement;
-try{const s=localStorage.getItem('theme');if(s)root.dataset.theme=s;}catch(e){}
-document.getElementById('theme').onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}};
-const links=[...document.querySelectorAll('nav.toc a')];
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
-document.querySelectorAll('main section[id]').forEach(s=>io.observe(s));
 </script>
 </body>
 </html>
